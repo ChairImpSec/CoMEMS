@@ -1,0 +1,16 @@
+{
+    "function_name": "PINI_SQUARE",
+    "inputs": 
+    [
+        {
+            "name": "x",
+            "type": "pointer[3]",
+            "annotation":
+            ["D0", "D1", "D2"]
+        }
+    ],
+    "internal_functions":
+    [
+
+    ]
+}

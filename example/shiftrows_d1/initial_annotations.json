@@ -1,0 +1,16 @@
+{
+    "function_name": "shiftrows",
+    "inputs": 
+    [
+        {
+            "name": "x",
+            "type": "array[16][2]",
+            "annotation":
+            ["D0", "D1"]
+        }
+    ],
+    "internal_functions":
+    [
+
+    ]
+}

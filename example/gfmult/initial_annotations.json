@@ -1,0 +1,28 @@
+{
+    "function_name": "gfmult",
+    "inputs": 
+    [
+        {
+            "name": "a",
+            "type": "pointer[1]",
+            "annotation":
+            ["D0"]
+        },
+        {
+            "name": "b",
+            "type": "pointer[1]",
+            "annotation":
+            ["D0"]
+        },
+        {
+            "name": "c",
+            "type": "pointer[1]",
+            "annotation":
+            ["D0"]
+        }
+    ],
+    "internal_functions":
+    [
+
+    ]
+}

@@ -1,0 +1,84 @@
+{
+    "function_name": "PINI_CANRIGHT",
+    "inputs": 
+    [
+        {
+            "name": "slices",
+            "type": "array[8][2]",
+            "annotation":
+            ["D0", "D1"]
+        },
+        {
+            "name": "out",
+            "type": "array[8][2]",
+            "annotation":
+            ["D0", "D1"]
+        }
+    ],
+    "internal_functions":
+    [
+        {
+            "name": "PINI_XOR",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[2]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[2]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[2]",
+                    "annotation": 
+                    ["D0", "D1"]
+                }
+            ]
+        },
+        {
+            "name": "PINI_AND",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[2]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[2]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[2]",
+                    "annotation": 
+                    ["D0", "D1"]
+                }
+            ]
+        },
+        {
+            "name": "PINI_XNOR",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[2]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[2]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[2]",
+                    "annotation": 
+                    ["D0", "D1"]
+                }
+            ]
+        }
+    ]
+}

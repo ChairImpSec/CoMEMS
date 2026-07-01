@@ -1,0 +1,59 @@
+{
+    "function_name": "PINI_AND",
+    "inputs": 
+    [
+        {
+            "name": "a",
+            "type": "pointer[2]",
+            "annotation":
+            ["D0", "D1"]
+        },
+        {
+            "name": "b",
+            "type": "pointer[2]",
+            "annotation":
+            ["D0", "D1"]
+        },
+        {
+            "name": "c",
+            "type": "pointer[2]",
+            "annotation":
+            ["D0", "D1"]
+        }
+    ],
+    "internal_functions":
+    [
+        {
+            "name": "getRandomnessByte",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[1]",
+                    "annotation": 
+                    ["R"]
+                }
+            ]
+        },
+        {
+            "name": "gfmult",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[1]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[1]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[1]",
+                    "annotation": 
+                    ["ARG0*ARG1"]
+                }
+            ]
+        }
+    ]
+}

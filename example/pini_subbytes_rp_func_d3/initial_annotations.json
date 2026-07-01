@@ -1,0 +1,47 @@
+{
+    "function_name": "subbyte_rp_share_func",
+    "inputs": 
+    [
+        {
+            "name": "a",
+            "type": "pointer[4]",
+            "annotation":
+            ["D0", "D1", "D2","D3"]
+        }
+    ],
+    "internal_functions":
+    [
+        {
+            "name": "square_share",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                }
+            ]
+        },
+        {
+            "name": "pini_and",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["D0", "D1", "D2", "D3"]
+                }
+            ]
+        }
+    ]
+}

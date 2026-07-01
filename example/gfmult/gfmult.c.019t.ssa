@@ -1,0 +1,220 @@
+
+;; Function gfmult (gfmult, funcdef_no=0, decl_uid=4169, cgraph_uid=1, symbol_order=0)
+
+gfmult (uint32_t * a, uint32_t * b, uint32_t * c)
+{
+  uint8_t tmp_a;
+  uint8_t tmp_b;
+  uint8_t r;
+  long unsigned int _1;
+  long unsigned int _2;
+  signed char tmp_b.0_3;
+  signed char _4;
+  signed char tmp_a.1_5;
+  signed char _6;
+  unsigned char _7;
+  unsigned char _8;
+  unsigned char _9;
+  signed char _10;
+  signed char tmp_a.2_11;
+  signed char _12;
+  signed char r.3_13;
+  signed char _14;
+  signed char _15;
+  signed char _16;
+  unsigned char _17;
+  signed char _18;
+  signed char _19;
+  unsigned char _20;
+  unsigned char _21;
+  unsigned char _22;
+  signed char _23;
+  signed char tmp_a.4_24;
+  signed char _25;
+  signed char r.5_26;
+  signed char _27;
+  signed char _28;
+  signed char _29;
+  unsigned char _30;
+  signed char _31;
+  signed char _32;
+  unsigned char _33;
+  unsigned char _34;
+  unsigned char _35;
+  signed char _36;
+  signed char tmp_a.6_37;
+  signed char _38;
+  signed char r.7_39;
+  signed char _40;
+  signed char _41;
+  signed char _42;
+  unsigned char _43;
+  signed char _44;
+  signed char _45;
+  unsigned char _46;
+  unsigned char _47;
+  unsigned char _48;
+  signed char _49;
+  signed char tmp_a.8_50;
+  signed char _51;
+  signed char r.9_52;
+  signed char _53;
+  signed char _54;
+  signed char _55;
+  unsigned char _56;
+  signed char _57;
+  signed char _58;
+  unsigned char _59;
+  unsigned char _60;
+  unsigned char _61;
+  signed char _62;
+  signed char tmp_a.10_63;
+  signed char _64;
+  signed char r.11_65;
+  signed char _66;
+  signed char _67;
+  signed char _68;
+  unsigned char _69;
+  signed char _70;
+  signed char _71;
+  unsigned char _72;
+  unsigned char _73;
+  unsigned char _74;
+  signed char _75;
+  signed char tmp_a.12_76;
+  signed char _77;
+  signed char r.13_78;
+  signed char _79;
+  signed char _80;
+  signed char _81;
+  unsigned char _82;
+  signed char _83;
+  signed char _84;
+  unsigned char _85;
+  unsigned char _86;
+  signed char _87;
+  signed char tmp_a.14_88;
+  signed char _89;
+  signed char r.15_90;
+  signed char _91;
+  signed char _92;
+  signed char _93;
+  unsigned char _94;
+  signed char _95;
+  signed char _96;
+  long unsigned int _97;
+
+  <bb 2> :
+  gimple_assign <mem_ref, _1, *b_99(D), NULL, NULL>
+  gimple_assign <nop_expr, tmp_b_100, _1, NULL, NULL>
+  gimple_assign <mem_ref, _2, *a_101(D), NULL, NULL>
+  gimple_assign <nop_expr, tmp_a_102, _2, NULL, NULL>
+  gimple_assign <nop_expr, tmp_b.0_3, tmp_b_100, NULL, NULL>
+  gimple_assign <rshift_expr, _4, tmp_b.0_3, 7, NULL>
+  gimple_assign <nop_expr, tmp_a.1_5, tmp_a_102, NULL, NULL>
+  gimple_assign <bit_and_expr, _6, _4, tmp_a.1_5, NULL>
+  gimple_assign <nop_expr, r_103, _6, NULL, NULL>
+  gimple_assign <rshift_expr, _7, tmp_b_100, 6, NULL>
+  gimple_assign <bit_and_expr, _8, _7, 1, NULL>
+  gimple_assign <negate_expr, _9, _8, NULL, NULL>
+  gimple_assign <nop_expr, _10, _9, NULL, NULL>
+  gimple_assign <nop_expr, tmp_a.2_11, tmp_a_102, NULL, NULL>
+  gimple_assign <bit_and_expr, _12, _10, tmp_a.2_11, NULL>
+  gimple_assign <nop_expr, r.3_13, r_103, NULL, NULL>
+  gimple_assign <rshift_expr, _14, r.3_13, 7, NULL>
+  gimple_assign <bit_and_expr, _15, _14, 27, NULL>
+  gimple_assign <bit_xor_expr, _16, _12, _15, NULL>
+  gimple_assign <mult_expr, _17, r_103, 2, NULL>
+  gimple_assign <nop_expr, _18, _17, NULL, NULL>
+  gimple_assign <bit_xor_expr, _19, _16, _18, NULL>
+  gimple_assign <nop_expr, r_104, _19, NULL, NULL>
+  gimple_assign <rshift_expr, _20, tmp_b_100, 5, NULL>
+  gimple_assign <bit_and_expr, _21, _20, 1, NULL>
+  gimple_assign <negate_expr, _22, _21, NULL, NULL>
+  gimple_assign <nop_expr, _23, _22, NULL, NULL>
+  gimple_assign <nop_expr, tmp_a.4_24, tmp_a_102, NULL, NULL>
+  gimple_assign <bit_and_expr, _25, _23, tmp_a.4_24, NULL>
+  gimple_assign <nop_expr, r.5_26, r_104, NULL, NULL>
+  gimple_assign <rshift_expr, _27, r.5_26, 7, NULL>
+  gimple_assign <bit_and_expr, _28, _27, 27, NULL>
+  gimple_assign <bit_xor_expr, _29, _25, _28, NULL>
+  gimple_assign <mult_expr, _30, r_104, 2, NULL>
+  gimple_assign <nop_expr, _31, _30, NULL, NULL>
+  gimple_assign <bit_xor_expr, _32, _29, _31, NULL>
+  gimple_assign <nop_expr, r_105, _32, NULL, NULL>
+  gimple_assign <rshift_expr, _33, tmp_b_100, 4, NULL>
+  gimple_assign <bit_and_expr, _34, _33, 1, NULL>
+  gimple_assign <negate_expr, _35, _34, NULL, NULL>
+  gimple_assign <nop_expr, _36, _35, NULL, NULL>
+  gimple_assign <nop_expr, tmp_a.6_37, tmp_a_102, NULL, NULL>
+  gimple_assign <bit_and_expr, _38, _36, tmp_a.6_37, NULL>
+  gimple_assign <nop_expr, r.7_39, r_105, NULL, NULL>
+  gimple_assign <rshift_expr, _40, r.7_39, 7, NULL>
+  gimple_assign <bit_and_expr, _41, _40, 27, NULL>
+  gimple_assign <bit_xor_expr, _42, _38, _41, NULL>
+  gimple_assign <mult_expr, _43, r_105, 2, NULL>
+  gimple_assign <nop_expr, _44, _43, NULL, NULL>
+  gimple_assign <bit_xor_expr, _45, _42, _44, NULL>
+  gimple_assign <nop_expr, r_106, _45, NULL, NULL>
+  gimple_assign <rshift_expr, _46, tmp_b_100, 3, NULL>
+  gimple_assign <bit_and_expr, _47, _46, 1, NULL>
+  gimple_assign <negate_expr, _48, _47, NULL, NULL>
+  gimple_assign <nop_expr, _49, _48, NULL, NULL>
+  gimple_assign <nop_expr, tmp_a.8_50, tmp_a_102, NULL, NULL>
+  gimple_assign <bit_and_expr, _51, _49, tmp_a.8_50, NULL>
+  gimple_assign <nop_expr, r.9_52, r_106, NULL, NULL>
+  gimple_assign <rshift_expr, _53, r.9_52, 7, NULL>
+  gimple_assign <bit_and_expr, _54, _53, 27, NULL>
+  gimple_assign <bit_xor_expr, _55, _51, _54, NULL>
+  gimple_assign <mult_expr, _56, r_106, 2, NULL>
+  gimple_assign <nop_expr, _57, _56, NULL, NULL>
+  gimple_assign <bit_xor_expr, _58, _55, _57, NULL>
+  gimple_assign <nop_expr, r_107, _58, NULL, NULL>
+  gimple_assign <rshift_expr, _59, tmp_b_100, 2, NULL>
+  gimple_assign <bit_and_expr, _60, _59, 1, NULL>
+  gimple_assign <negate_expr, _61, _60, NULL, NULL>
+  gimple_assign <nop_expr, _62, _61, NULL, NULL>
+  gimple_assign <nop_expr, tmp_a.10_63, tmp_a_102, NULL, NULL>
+  gimple_assign <bit_and_expr, _64, _62, tmp_a.10_63, NULL>
+  gimple_assign <nop_expr, r.11_65, r_107, NULL, NULL>
+  gimple_assign <rshift_expr, _66, r.11_65, 7, NULL>
+  gimple_assign <bit_and_expr, _67, _66, 27, NULL>
+  gimple_assign <bit_xor_expr, _68, _64, _67, NULL>
+  gimple_assign <mult_expr, _69, r_107, 2, NULL>
+  gimple_assign <nop_expr, _70, _69, NULL, NULL>
+  gimple_assign <bit_xor_expr, _71, _68, _70, NULL>
+  gimple_assign <nop_expr, r_108, _71, NULL, NULL>
+  gimple_assign <rshift_expr, _72, tmp_b_100, 1, NULL>
+  gimple_assign <bit_and_expr, _73, _72, 1, NULL>
+  gimple_assign <negate_expr, _74, _73, NULL, NULL>
+  gimple_assign <nop_expr, _75, _74, NULL, NULL>
+  gimple_assign <nop_expr, tmp_a.12_76, tmp_a_102, NULL, NULL>
+  gimple_assign <bit_and_expr, _77, _75, tmp_a.12_76, NULL>
+  gimple_assign <nop_expr, r.13_78, r_108, NULL, NULL>
+  gimple_assign <rshift_expr, _79, r.13_78, 7, NULL>
+  gimple_assign <bit_and_expr, _80, _79, 27, NULL>
+  gimple_assign <bit_xor_expr, _81, _77, _80, NULL>
+  gimple_assign <mult_expr, _82, r_108, 2, NULL>
+  gimple_assign <nop_expr, _83, _82, NULL, NULL>
+  gimple_assign <bit_xor_expr, _84, _81, _83, NULL>
+  gimple_assign <nop_expr, r_109, _84, NULL, NULL>
+  gimple_assign <bit_and_expr, _85, tmp_b_100, 1, NULL>
+  gimple_assign <negate_expr, _86, _85, NULL, NULL>
+  gimple_assign <nop_expr, _87, _86, NULL, NULL>
+  gimple_assign <nop_expr, tmp_a.14_88, tmp_a_102, NULL, NULL>
+  gimple_assign <bit_and_expr, _89, _87, tmp_a.14_88, NULL>
+  gimple_assign <nop_expr, r.15_90, r_109, NULL, NULL>
+  gimple_assign <rshift_expr, _91, r.15_90, 7, NULL>
+  gimple_assign <bit_and_expr, _92, _91, 27, NULL>
+  gimple_assign <bit_xor_expr, _93, _89, _92, NULL>
+  gimple_assign <mult_expr, _94, r_109, 2, NULL>
+  gimple_assign <nop_expr, _95, _94, NULL, NULL>
+  gimple_assign <bit_xor_expr, _96, _93, _95, NULL>
+  gimple_assign <nop_expr, r_110, _96, NULL, NULL>
+  gimple_assign <nop_expr, _97, r_110, NULL, NULL>
+  gimple_assign <ssa_name, *c_111(D), _97, NULL, NULL>
+  gimple_return <NULL>
+
+}
+
+

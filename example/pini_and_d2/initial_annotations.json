@@ -1,0 +1,38 @@
+{
+    "function_name": "PINI_AND",
+    "inputs": 
+    [
+        {
+            "name": "a",
+            "type": "pointer[3]",
+            "annotation":
+            ["D0", "D1", "D2"]
+        },
+        {
+            "name": "b",
+            "type": "pointer[3]",
+            "annotation":
+            ["D0", "D1", "D2"]
+        },
+        {
+            "name": "c",
+            "type": "pointer[3]",
+            "annotation":
+            ["D0", "D1", "D2"]
+        }
+    ],
+    "internal_functions":
+    [
+        {
+            "name": "getRandomness",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[1]",
+                    "annotation": 
+                    ["R"]
+                }
+            ]
+        }
+    ]
+}

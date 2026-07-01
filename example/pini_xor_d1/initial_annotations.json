@@ -1,0 +1,28 @@
+{
+    "function_name": "PINI_XOR",
+    "inputs": 
+    [
+        {
+            "name": "x",
+            "type": "pointer[2]",
+            "annotation":
+            ["D0", "D1"]
+        },
+        {
+            "name": "y",
+            "type": "pointer[2]",
+            "annotation":
+            ["D0", "D1"]
+        },
+        {
+            "name": "z",
+            "type": "pointer[2]",
+            "annotation":
+            ["D0", "D1"]
+        }
+    ],
+    "internal_functions":
+    [
+
+    ]
+}

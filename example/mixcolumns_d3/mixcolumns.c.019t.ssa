@@ -1,0 +1,178 @@
+
+;; Function mixcolumns (mixcolumns, funcdef_no=0, decl_uid=4167, cgraph_uid=1, symbol_order=0)
+
+mixcolumns (uint32_t[4] * x)
+{
+  uint32_t b3;
+  uint32_t b2;
+  uint32_t b1;
+  uint32_t b0;
+  uint32_t a3;
+  uint32_t a2;
+  uint32_t a1;
+  uint32_t a0;
+  uint32_t c;
+  uint32_t i;
+  long unsigned int _1;
+  uint32_t[4] * _2;
+  long unsigned int _3;
+  sizetype _4;
+  uint32_t[4] * _5;
+  long unsigned int _6;
+  sizetype _7;
+  uint32_t[4] * _8;
+  long unsigned int _9;
+  sizetype _10;
+  uint32_t[4] * _11;
+  long unsigned int _12;
+  long unsigned int _13;
+  long unsigned int _14;
+  long unsigned int _15;
+  long unsigned int _16;
+  long unsigned int _17;
+  long unsigned int _18;
+  long unsigned int _19;
+  long unsigned int _20;
+  long unsigned int _21;
+  long unsigned int _22;
+  long unsigned int _23;
+  long unsigned int _24;
+  long unsigned int _25;
+  long unsigned int _26;
+  long unsigned int _27;
+  long unsigned int _28;
+  long unsigned int _29;
+  long unsigned int _30;
+  long unsigned int _31;
+  long unsigned int _32;
+  long unsigned int _33;
+  long unsigned int _34;
+  long unsigned int _35;
+  uint32_t[4] * _36;
+  long unsigned int _37;
+  long unsigned int _38;
+  long unsigned int _39;
+  long unsigned int _40;
+  long unsigned int _41;
+  sizetype _42;
+  uint32_t[4] * _43;
+  long unsigned int _44;
+  long unsigned int _45;
+  long unsigned int _46;
+  long unsigned int _47;
+  long unsigned int _48;
+  sizetype _49;
+  uint32_t[4] * _50;
+  long unsigned int _51;
+  long unsigned int _52;
+  long unsigned int _53;
+  long unsigned int _54;
+  long unsigned int _55;
+  sizetype _56;
+  uint32_t[4] * _57;
+  long unsigned int _58;
+
+  <bb 2> :
+  gimple_assign <integer_cst, i_63, 0, NULL, NULL>
+  goto <bb 7>; [INV]
+
+  <bb 3> :
+  gimple_assign <integer_cst, c_65, 0, NULL, NULL>
+  goto <bb 5>; [INV]
+
+  <bb 4> :
+  gimple_assign <mult_expr, _1, c_60, 64, NULL>
+  gimple_assign <pointer_plus_expr, _2, x_67(D), _1, NULL>
+  gimple_assign <array_ref, a0_68, *_2[i_59], NULL, NULL>
+  gimple_assign <mult_expr, _3, c_60, 64, NULL>
+  gimple_assign <plus_expr, _4, _3, 16, NULL>
+  gimple_assign <pointer_plus_expr, _5, x_67(D), _4, NULL>
+  gimple_assign <array_ref, a1_69, *_5[i_59], NULL, NULL>
+  gimple_assign <mult_expr, _6, c_60, 64, NULL>
+  gimple_assign <plus_expr, _7, _6, 32, NULL>
+  gimple_assign <pointer_plus_expr, _8, x_67(D), _7, NULL>
+  gimple_assign <array_ref, a2_70, *_8[i_59], NULL, NULL>
+  gimple_assign <mult_expr, _9, c_60, 64, NULL>
+  gimple_assign <plus_expr, _10, _9, 48, NULL>
+  gimple_assign <pointer_plus_expr, _11, x_67(D), _10, NULL>
+  gimple_assign <array_ref, a3_71, *_11[i_59], NULL, NULL>
+  gimple_assign <lshift_expr, _12, a0_68, 1, NULL>
+  gimple_assign <rshift_expr, _13, a0_68, 7, NULL>
+  gimple_assign <bit_and_expr, _14, _13, 1, NULL>
+  gimple_assign <mult_expr, _15, _14, 27, NULL>
+  gimple_assign <bit_xor_expr, _16, _12, _15, NULL>
+  gimple_assign <bit_and_expr, b0_72, _16, 255, NULL>
+  gimple_assign <lshift_expr, _17, a1_69, 1, NULL>
+  gimple_assign <rshift_expr, _18, a1_69, 7, NULL>
+  gimple_assign <bit_and_expr, _19, _18, 1, NULL>
+  gimple_assign <mult_expr, _20, _19, 27, NULL>
+  gimple_assign <bit_xor_expr, _21, _17, _20, NULL>
+  gimple_assign <bit_and_expr, b1_73, _21, 255, NULL>
+  gimple_assign <lshift_expr, _22, a2_70, 1, NULL>
+  gimple_assign <rshift_expr, _23, a2_70, 7, NULL>
+  gimple_assign <bit_and_expr, _24, _23, 1, NULL>
+  gimple_assign <mult_expr, _25, _24, 27, NULL>
+  gimple_assign <bit_xor_expr, _26, _22, _25, NULL>
+  gimple_assign <bit_and_expr, b2_74, _26, 255, NULL>
+  gimple_assign <lshift_expr, _27, a3_71, 1, NULL>
+  gimple_assign <rshift_expr, _28, a3_71, 7, NULL>
+  gimple_assign <bit_and_expr, _29, _28, 1, NULL>
+  gimple_assign <mult_expr, _30, _29, 27, NULL>
+  gimple_assign <bit_xor_expr, _31, _27, _30, NULL>
+  gimple_assign <bit_and_expr, b3_75, _31, 255, NULL>
+  gimple_assign <bit_xor_expr, _32, b0_72, b1_73, NULL>
+  gimple_assign <bit_xor_expr, _33, a1_69, _32, NULL>
+  gimple_assign <bit_xor_expr, _34, a2_70, _33, NULL>
+  gimple_assign <mult_expr, _35, c_60, 64, NULL>
+  gimple_assign <pointer_plus_expr, _36, x_67(D), _35, NULL>
+  gimple_assign <bit_xor_expr, _37, a3_71, _34, NULL>
+  gimple_assign <ssa_name, *_36[i_59], _37, NULL, NULL>
+  gimple_assign <bit_xor_expr, _38, a0_68, b1_73, NULL>
+  gimple_assign <bit_xor_expr, _39, b2_74, _38, NULL>
+  gimple_assign <bit_xor_expr, _40, a2_70, _39, NULL>
+  gimple_assign <mult_expr, _41, c_60, 64, NULL>
+  gimple_assign <plus_expr, _42, _41, 16, NULL>
+  gimple_assign <pointer_plus_expr, _43, x_67(D), _42, NULL>
+  gimple_assign <bit_xor_expr, _44, a3_71, _40, NULL>
+  gimple_assign <ssa_name, *_43[i_59], _44, NULL, NULL>
+  gimple_assign <bit_xor_expr, _45, a0_68, a1_69, NULL>
+  gimple_assign <bit_xor_expr, _46, b2_74, _45, NULL>
+  gimple_assign <bit_xor_expr, _47, b3_75, _46, NULL>
+  gimple_assign <mult_expr, _48, c_60, 64, NULL>
+  gimple_assign <plus_expr, _49, _48, 32, NULL>
+  gimple_assign <pointer_plus_expr, _50, x_67(D), _49, NULL>
+  gimple_assign <bit_xor_expr, _51, a3_71, _47, NULL>
+  gimple_assign <ssa_name, *_50[i_59], _51, NULL, NULL>
+  gimple_assign <bit_xor_expr, _52, b0_72, a0_68, NULL>
+  gimple_assign <bit_xor_expr, _53, a1_69, _52, NULL>
+  gimple_assign <bit_xor_expr, _54, a2_70, _53, NULL>
+  gimple_assign <mult_expr, _55, c_60, 64, NULL>
+  gimple_assign <plus_expr, _56, _55, 48, NULL>
+  gimple_assign <pointer_plus_expr, _57, x_67(D), _56, NULL>
+  gimple_assign <bit_xor_expr, _58, b3_75, _54, NULL>
+  gimple_assign <ssa_name, *_57[i_59], _58, NULL, NULL>
+  gimple_assign <plus_expr, c_80, c_60, 1, NULL>
+
+  <bb 5> :
+  # gimple_phi <c_60, c_65(3), c_80(4)>
+  gimple_cond <le_expr, c_60, 3, NULL, NULL>
+    goto <bb 4>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 6> :
+  gimple_assign <plus_expr, i_66, i_59, 1, NULL>
+
+  <bb 7> :
+  # gimple_phi <i_59, i_63(2), i_66(6)>
+  gimple_cond <le_expr, i_59, 3, NULL, NULL>
+    goto <bb 3>; [INV]
+  else
+    goto <bb 8>; [INV]
+
+  <bb 8> :
+  gimple_return <NULL>
+
+}
+
+

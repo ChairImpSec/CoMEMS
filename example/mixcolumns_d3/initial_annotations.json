@@ -1,0 +1,16 @@
+{
+    "function_name": "mixcolumns",
+    "inputs": 
+    [
+        {
+            "name": "x",
+            "type": "array[16][4]",
+            "annotation":
+            ["D0", "D1", "D2", "D3"]
+        }
+    ],
+    "internal_functions":
+    [
+
+    ]
+}

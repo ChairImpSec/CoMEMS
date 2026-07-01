@@ -1,0 +1,84 @@
+{
+    "function_name": "PINI_CANRIGHT",
+    "inputs": 
+    [
+        {
+            "name": "slices",
+            "type": "array[8][4]",
+            "annotation":
+            ["D0", "D1", "D2", "D3"]
+        },
+        {
+            "name": "out",
+            "type": "array[8][4]",
+            "annotation":
+            ["D0", "D1", "D2", "D3"]
+        }
+    ],
+    "internal_functions":
+    [
+        {
+            "name": "PINI_XOR",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["D0", "D1", "D2", "D3"]
+                }
+            ]
+        },
+        {
+            "name": "PINI_AND",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["D0", "D1", "D2", "D3"]
+                }
+            ]
+        },
+        {
+            "name": "PINI_XNOR",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["D0", "D1", "D2", "D3"]
+                }
+            ]
+        }
+    ]
+}

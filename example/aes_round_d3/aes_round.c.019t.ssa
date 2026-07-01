@@ -1,0 +1,35 @@
+
+;; Function aes_round (aes_round, funcdef_no=0, decl_uid=4168, cgraph_uid=1, symbol_order=0)
+
+aes_round (uint32_t[4] * x, uint32_t * k)
+{
+  uint32_t i;
+  long unsigned int _1;
+  uint32_t[4] * _2;
+
+  <bb 2> :
+  gimple_call <keyadd, NULL, x_6(D), k_7(D)>
+  gimple_assign <integer_cst, i_9, 0, NULL, NULL>
+  goto <bb 4>; [INV]
+
+  <bb 3> :
+  gimple_assign <mult_expr, _1, i_3, 16, NULL>
+  gimple_assign <pointer_plus_expr, _2, x_6(D), _1, NULL>
+  gimple_call <sbox, NULL, _2>
+  gimple_assign <plus_expr, i_13, i_3, 1, NULL>
+
+  <bb 4> :
+  # gimple_phi <i_3, i_9(2), i_13(3)>
+  gimple_cond <le_expr, i_3, 15, NULL, NULL>
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 5> :
+  gimple_call <shiftrows, NULL, x_6(D)>
+  gimple_call <mixcolumns, NULL, x_6(D)>
+  gimple_return <NULL>
+
+}
+
+

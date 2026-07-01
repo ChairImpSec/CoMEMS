@@ -1,0 +1,249 @@
+
+;; Function pini_multiplication (pini_multiplication, funcdef_no=0, decl_uid=4169, cgraph_uid=1, symbol_order=0)
+
+pini_multiplication (uint32_t * x, uint32_t * y, uint32_t * z)
+{
+  uint32_t p1;
+  uint32_t p0;
+  uint32_t s;
+  uint8_t l;
+  uint8_t k;
+  uint8_t j;
+  uint8_t i;
+  uint32_t c[4][4];
+  uint32_t r[4][4];
+  int _1;
+  int _2;
+  uint32_t * _3;
+  int _4;
+  int _5;
+  long unsigned int _6;
+  int _7;
+  int _8;
+  long unsigned int _9;
+  unsigned int _10;
+  unsigned int _11;
+  uint32_t * _12;
+  long unsigned int _13;
+  int _14;
+  int _15;
+  long unsigned int _16;
+  unsigned int _17;
+  unsigned int _18;
+  uint32_t * _19;
+  long unsigned int _20;
+  long unsigned int _21;
+  int _22;
+  int _23;
+  long unsigned int _24;
+  unsigned int _25;
+  unsigned int _26;
+  uint32_t * _27;
+  long unsigned int _28;
+  int _29;
+  int _30;
+  long unsigned int _31;
+  long unsigned int _32;
+  long unsigned int _33;
+  long unsigned int _34;
+  long unsigned int _35;
+  long unsigned int _36;
+  long unsigned int _37;
+  long unsigned int _38;
+  long unsigned int _39;
+  long unsigned int _40;
+  uint32_t * _41;
+  long unsigned int _42;
+  uint32_t * _43;
+  long unsigned int _44;
+  long unsigned int _45;
+  long unsigned int _46;
+  long unsigned int _47;
+  long unsigned int _48;
+  long unsigned int _49;
+  long unsigned int _50;
+  uint32_t * _51;
+  long unsigned int _52;
+  uint32_t * _53;
+  long unsigned int _54;
+  uint32_t * _55;
+  long unsigned int _56;
+  long unsigned int _57;
+  long unsigned int _58;
+  long unsigned int _59;
+  long unsigned int _60;
+  long unsigned int _61;
+  long unsigned int _62;
+  uint32_t * _63;
+  long unsigned int _64;
+  uint32_t * _65;
+  long unsigned int _66;
+  uint32_t * _67;
+  long unsigned int _68;
+  long unsigned int _69;
+  long unsigned int _70;
+  long unsigned int _71;
+  long unsigned int _72;
+  long unsigned int _73;
+  long unsigned int _74;
+  uint32_t * _75;
+  long unsigned int _76;
+
+  <bb 2> :
+  gimple_assign <integer_cst, i_86, 0, NULL, NULL>
+  goto <bb 7>; [INV]
+
+  <bb 3> :
+  gimple_assign <plus_expr, j_105, i_77, 1, NULL>
+  goto <bb 5>; [INV]
+
+  <bb 4> :
+  gimple_assign <nop_expr, _1, i_77, NULL, NULL>
+  gimple_assign <nop_expr, _2, j_78, NULL, NULL>
+  gimple_assign <addr_expr, _3, &r[_1][_2], NULL, NULL>
+  gimple_call <getRandomness, NULL, _3>
+  gimple_assign <nop_expr, _4, i_77, NULL, NULL>
+  gimple_assign <nop_expr, _5, j_78, NULL, NULL>
+  gimple_assign <array_ref, _6, r[_4][_5], NULL, NULL>
+  gimple_assign <nop_expr, _7, j_78, NULL, NULL>
+  gimple_assign <nop_expr, _8, i_77, NULL, NULL>
+  gimple_assign <negate_expr, _9, _6, NULL, NULL>
+  gimple_assign <ssa_name, r[_7][_8], _9, NULL, NULL>
+  gimple_assign <plus_expr, j_109, j_78, 1, NULL>
+
+  <bb 5> :
+  # gimple_phi <j_78, j_105(3), j_109(4)>
+  gimple_cond <le_expr, j_78, 3, NULL, NULL>
+    goto <bb 4>; [INV]
+  else
+    goto <bb 6>; [INV]
+
+  <bb 6> :
+  gimple_assign <plus_expr, i_106, i_77, 1, NULL>
+
+  <bb 7> :
+  # gimple_phi <i_77, i_86(2), i_106(6)>
+  gimple_cond <le_expr, i_77, 3, NULL, NULL>
+    goto <bb 3>; [INV]
+  else
+    goto <bb 8>; [INV]
+
+  <bb 8> :
+  gimple_assign <integer_cst, k_88, 0, NULL, NULL>
+  goto <bb 15>; [INV]
+
+  <bb 9> :
+  gimple_assign <integer_cst, l_98, 0, NULL, NULL>
+  goto <bb 13>; [INV]
+
+  <bb 10> :
+  gimple_cond <ne_expr, l_80, k_79, NULL, NULL>
+    goto <bb 11>; [INV]
+  else
+    goto <bb 12>; [INV]
+
+  <bb 11> :
+  gimple_assign <nop_expr, _10, l_80, NULL, NULL>
+  gimple_assign <mult_expr, _11, _10, 4, NULL>
+  gimple_assign <pointer_plus_expr, _12, y_90(D), _11, NULL>
+  gimple_assign <mem_ref, _13, *_12, NULL, NULL>
+  gimple_assign <nop_expr, _14, k_79, NULL, NULL>
+  gimple_assign <nop_expr, _15, l_80, NULL, NULL>
+  gimple_assign <array_ref, _16, r[_14][_15], NULL, NULL>
+  gimple_assign <minus_expr, s_100, _13, _16, NULL>
+  gimple_assign <nop_expr, _17, k_79, NULL, NULL>
+  gimple_assign <mult_expr, _18, _17, 4, NULL>
+  gimple_assign <pointer_plus_expr, _19, x_89(D), _18, NULL>
+  gimple_assign <mem_ref, _20, *_19, NULL, NULL>
+  gimple_assign <plus_expr, _21, _20, 1, NULL>
+  gimple_assign <nop_expr, _22, k_79, NULL, NULL>
+  gimple_assign <nop_expr, _23, l_80, NULL, NULL>
+  gimple_assign <array_ref, _24, r[_22][_23], NULL, NULL>
+  gimple_assign <mult_expr, p0_101, _21, _24, NULL>
+  gimple_assign <nop_expr, _25, k_79, NULL, NULL>
+  gimple_assign <mult_expr, _26, _25, 4, NULL>
+  gimple_assign <pointer_plus_expr, _27, x_89(D), _26, NULL>
+  gimple_assign <mem_ref, _28, *_27, NULL, NULL>
+  gimple_assign <mult_expr, p1_102, s_100, _28, NULL>
+  gimple_assign <nop_expr, _29, k_79, NULL, NULL>
+  gimple_assign <nop_expr, _30, l_80, NULL, NULL>
+  gimple_assign <plus_expr, _31, p0_101, p1_102, NULL>
+  gimple_assign <ssa_name, c[_29][_30], _31, NULL, NULL>
+
+  <bb 12> :
+  gimple_assign <plus_expr, l_104, l_80, 1, NULL>
+
+  <bb 13> :
+  # gimple_phi <l_80, l_98(9), l_104(12)>
+  gimple_cond <le_expr, l_80, 3, NULL, NULL>
+    goto <bb 10>; [INV]
+  else
+    goto <bb 14>; [INV]
+
+  <bb 14> :
+  gimple_assign <plus_expr, k_99, k_79, 1, NULL>
+
+  <bb 15> :
+  # gimple_phi <k_79, k_88(8), k_99(14)>
+  gimple_cond <le_expr, k_79, 3, NULL, NULL>
+    goto <bb 9>; [INV]
+  else
+    goto <bb 16>; [INV]
+
+  <bb 16> :
+  gimple_assign <mem_ref, _32, *x_89(D), NULL, NULL>
+  gimple_assign <mem_ref, _33, *y_90(D), NULL, NULL>
+  gimple_assign <mult_expr, _34, _32, _33, NULL>
+  gimple_assign <array_ref, _35, c[0][1], NULL, NULL>
+  gimple_assign <plus_expr, _36, _34, _35, NULL>
+  gimple_assign <array_ref, _37, c[0][2], NULL, NULL>
+  gimple_assign <plus_expr, _38, _36, _37, NULL>
+  gimple_assign <array_ref, _39, c[0][3], NULL, NULL>
+  gimple_assign <plus_expr, _40, _38, _39, NULL>
+  gimple_assign <ssa_name, *z_91(D), _40, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _41, x_89(D), 4, NULL>
+  gimple_assign <mem_ref, _42, *_41, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _43, y_90(D), 4, NULL>
+  gimple_assign <mem_ref, _44, *_43, NULL, NULL>
+  gimple_assign <mult_expr, _45, _42, _44, NULL>
+  gimple_assign <array_ref, _46, c[1][0], NULL, NULL>
+  gimple_assign <plus_expr, _47, _45, _46, NULL>
+  gimple_assign <array_ref, _48, c[1][2], NULL, NULL>
+  gimple_assign <plus_expr, _49, _47, _48, NULL>
+  gimple_assign <array_ref, _50, c[1][3], NULL, NULL>
+  gimple_assign <pointer_plus_expr, _51, z_91(D), 4, NULL>
+  gimple_assign <plus_expr, _52, _49, _50, NULL>
+  gimple_assign <ssa_name, *_51, _52, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _53, x_89(D), 8, NULL>
+  gimple_assign <mem_ref, _54, *_53, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _55, y_90(D), 8, NULL>
+  gimple_assign <mem_ref, _56, *_55, NULL, NULL>
+  gimple_assign <mult_expr, _57, _54, _56, NULL>
+  gimple_assign <array_ref, _58, c[2][0], NULL, NULL>
+  gimple_assign <plus_expr, _59, _57, _58, NULL>
+  gimple_assign <array_ref, _60, c[2][1], NULL, NULL>
+  gimple_assign <plus_expr, _61, _59, _60, NULL>
+  gimple_assign <array_ref, _62, c[2][3], NULL, NULL>
+  gimple_assign <pointer_plus_expr, _63, z_91(D), 8, NULL>
+  gimple_assign <plus_expr, _64, _61, _62, NULL>
+  gimple_assign <ssa_name, *_63, _64, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _65, x_89(D), 12, NULL>
+  gimple_assign <mem_ref, _66, *_65, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _67, y_90(D), 12, NULL>
+  gimple_assign <mem_ref, _68, *_67, NULL, NULL>
+  gimple_assign <mult_expr, _69, _66, _68, NULL>
+  gimple_assign <array_ref, _70, c[3][0], NULL, NULL>
+  gimple_assign <plus_expr, _71, _69, _70, NULL>
+  gimple_assign <array_ref, _72, c[3][1], NULL, NULL>
+  gimple_assign <plus_expr, _73, _71, _72, NULL>
+  gimple_assign <array_ref, _74, c[3][2], NULL, NULL>
+  gimple_assign <pointer_plus_expr, _75, z_91(D), 12, NULL>
+  gimple_assign <plus_expr, _76, _73, _74, NULL>
+  gimple_assign <ssa_name, *_75, _76, NULL, NULL>
+  gimple_assign <constructor, r, {CLOBBER}, NULL, NULL>
+  gimple_assign <constructor, c, {CLOBBER}, NULL, NULL>
+  gimple_return <NULL>
+
+}
+
+

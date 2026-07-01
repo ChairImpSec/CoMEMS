@@ -1,0 +1,22 @@
+{
+    "function_name": "keyadd",
+    "inputs": 
+    [
+        {
+            "name": "x",
+            "type": "array[16][2]",
+            "annotation":
+            ["D0", "D1"]
+        },
+        {
+            "name": "k",
+            "type": "pointer[16]",
+            "annotation":
+            ["D0","D0","D0","D0","D0","D0","D0","D0","D0","D0","D0","D0","D0","D0","D0","D0"]
+        }
+    ],
+    "internal_functions":
+    [
+
+    ]
+}

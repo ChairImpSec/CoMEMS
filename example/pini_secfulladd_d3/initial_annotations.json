@@ -1,0 +1,75 @@
+{
+    "function_name": "PINI_SECFULLADD",
+    "inputs": 
+    [
+        {
+            "name": "x",
+            "type": "pointer[4]",
+            "annotation":
+            ["D0", "D1", "D2", "D3"]
+        },
+        {
+            "name": "y",
+            "type": "pointer[4]",
+            "annotation":
+            ["D0", "D1", "D2", "D3"]
+        },
+        {
+            "name": "z",
+            "type": "pointer[4]",
+            "annotation":
+            ["D0", "D1", "D2","D3"]
+        },
+        {
+            "name": "w",
+            "type": "pointer[4]",
+            "annotation":
+            ["D0", "D1", "D2","D3"]
+        }
+    ],
+    "internal_functions":
+    [
+        {
+            "name": "PINI_XOR",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["D0", "D1", "D2", "D3"]
+                }
+            ]
+        },
+        {
+            "name": "PINI_AND",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[4]",
+                    "annotation": 
+                    ["D0", "D1", "D2", "D3"]
+                }
+            ]
+        }
+    ]
+}

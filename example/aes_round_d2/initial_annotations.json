@@ -1,0 +1,70 @@
+{
+    "function_name": "aes_round",
+    "inputs": 
+    [
+        {
+            "name": "x",
+            "type": "array[16][3]",
+            "annotation":
+            ["D0", "D1", "D2"]
+        },
+        {
+            "name": "k",
+            "type": "pointer[16]",
+            "annotation":
+            ["D0","D0","D0","D0","D0","D0","D0","D0","D0","D0","D0","D0","D0","D0","D0","D0"]
+        }
+    ],
+    "internal_functions":
+    [
+        {
+            "name": "keyadd",
+            "arguments":
+            [
+                {
+                    "type" : "array[16][3]",
+                    "annotation": 
+                    ["UNCHANGED","UNCHANGED","UNCHANGED"]
+                },
+                {
+                    "type" : "pointer[16]",
+                    "annotation": 
+                    ["UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED","UNCHANGED"]
+                }
+            ]
+        },
+        {
+            "name": "sbox",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[3]",
+                    "annotation": 
+                    ["UNCHANGED","UNCHANGED","UNCHANGED"]
+                }
+            ]
+        },
+        {
+            "name": "shiftrows",
+            "arguments":
+            [
+                {
+                    "type" : "array[16][3]",
+                    "annotation": 
+                    ["UNCHANGED","UNCHANGED","UNCHANGED"]
+                }
+            ]
+        },
+        {
+            "name": "mixcolumns",
+            "arguments":
+            [
+                {
+                    "type" : "array[16][3]",
+                    "annotation": 
+                    ["UNCHANGED","UNCHANGED","UNCHANGED"]
+                }
+            ]
+        }
+    ]
+}

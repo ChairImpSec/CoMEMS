@@ -1,0 +1,108 @@
+
+;; Function shiftrows (shiftrows, funcdef_no=0, decl_uid=4167, cgraph_uid=1, symbol_order=0)
+
+shiftrows (uint32_t[4] * x)
+{
+  uint32_t tmp;
+  uint32_t i;
+  uint32_t[4] * _1;
+  uint32_t[4] * _2;
+  uint32_t[4] * _3;
+  long unsigned int _4;
+  uint32_t[4] * _5;
+  uint32_t[4] * _6;
+  long unsigned int _7;
+  uint32_t[4] * _8;
+  uint32_t[4] * _9;
+  long unsigned int _10;
+  uint32_t[4] * _11;
+  uint32_t[4] * _12;
+  uint32_t[4] * _13;
+  uint32_t[4] * _14;
+  long unsigned int _15;
+  uint32_t[4] * _16;
+  uint32_t[4] * _17;
+  uint32_t[4] * _18;
+  uint32_t[4] * _19;
+  long unsigned int _20;
+  uint32_t[4] * _21;
+  uint32_t[4] * _22;
+  uint32_t[4] * _23;
+  uint32_t[4] * _24;
+  long unsigned int _25;
+  uint32_t[4] * _26;
+  uint32_t[4] * _27;
+  long unsigned int _28;
+  uint32_t[4] * _29;
+  uint32_t[4] * _30;
+  long unsigned int _31;
+  uint32_t[4] * _32;
+
+  <bb 2> :
+  gimple_assign <integer_cst, i_35, 0, NULL, NULL>
+  goto <bb 4>; [INV]
+
+  <bb 3> :
+  gimple_assign <pointer_plus_expr, _1, x_37(D), 16, NULL>
+  gimple_assign <array_ref, tmp_38, *_1[i_33], NULL, NULL>
+  gimple_assign <pointer_plus_expr, _2, x_37(D), 80, NULL>
+  gimple_assign <pointer_plus_expr, _3, x_37(D), 16, NULL>
+  gimple_assign <array_ref, _4, *_2[i_33], NULL, NULL>
+  gimple_assign <ssa_name, *_3[i_33], _4, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _5, x_37(D), 144, NULL>
+  gimple_assign <pointer_plus_expr, _6, x_37(D), 80, NULL>
+  gimple_assign <array_ref, _7, *_5[i_33], NULL, NULL>
+  gimple_assign <ssa_name, *_6[i_33], _7, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _8, x_37(D), 208, NULL>
+  gimple_assign <pointer_plus_expr, _9, x_37(D), 144, NULL>
+  gimple_assign <array_ref, _10, *_8[i_33], NULL, NULL>
+  gimple_assign <ssa_name, *_9[i_33], _10, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _11, x_37(D), 208, NULL>
+  gimple_assign <ssa_name, *_11[i_33], tmp_38, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _12, x_37(D), 32, NULL>
+  gimple_assign <array_ref, tmp_43, *_12[i_33], NULL, NULL>
+  gimple_assign <pointer_plus_expr, _13, x_37(D), 160, NULL>
+  gimple_assign <pointer_plus_expr, _14, x_37(D), 32, NULL>
+  gimple_assign <array_ref, _15, *_13[i_33], NULL, NULL>
+  gimple_assign <ssa_name, *_14[i_33], _15, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _16, x_37(D), 160, NULL>
+  gimple_assign <ssa_name, *_16[i_33], tmp_43, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _17, x_37(D), 96, NULL>
+  gimple_assign <array_ref, tmp_46, *_17[i_33], NULL, NULL>
+  gimple_assign <pointer_plus_expr, _18, x_37(D), 224, NULL>
+  gimple_assign <pointer_plus_expr, _19, x_37(D), 96, NULL>
+  gimple_assign <array_ref, _20, *_18[i_33], NULL, NULL>
+  gimple_assign <ssa_name, *_19[i_33], _20, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _21, x_37(D), 224, NULL>
+  gimple_assign <ssa_name, *_21[i_33], tmp_46, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _22, x_37(D), 240, NULL>
+  gimple_assign <array_ref, tmp_49, *_22[i_33], NULL, NULL>
+  gimple_assign <pointer_plus_expr, _23, x_37(D), 176, NULL>
+  gimple_assign <pointer_plus_expr, _24, x_37(D), 240, NULL>
+  gimple_assign <array_ref, _25, *_23[i_33], NULL, NULL>
+  gimple_assign <ssa_name, *_24[i_33], _25, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _26, x_37(D), 112, NULL>
+  gimple_assign <pointer_plus_expr, _27, x_37(D), 176, NULL>
+  gimple_assign <array_ref, _28, *_26[i_33], NULL, NULL>
+  gimple_assign <ssa_name, *_27[i_33], _28, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _29, x_37(D), 48, NULL>
+  gimple_assign <pointer_plus_expr, _30, x_37(D), 112, NULL>
+  gimple_assign <array_ref, _31, *_29[i_33], NULL, NULL>
+  gimple_assign <ssa_name, *_30[i_33], _31, NULL, NULL>
+  gimple_assign <pointer_plus_expr, _32, x_37(D), 48, NULL>
+  gimple_assign <ssa_name, *_32[i_33], tmp_49, NULL, NULL>
+  gimple_assign <plus_expr, i_54, i_33, 1, NULL>
+
+  <bb 4> :
+  # gimple_phi <i_33, i_35(2), i_54(3)>
+  gimple_cond <le_expr, i_33, 3, NULL, NULL>
+    goto <bb 3>; [INV]
+  else
+    goto <bb 5>; [INV]
+
+  <bb 5> :
+  gimple_return <NULL>
+
+}
+
+

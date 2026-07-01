@@ -1,0 +1,38 @@
+{
+    "function_name": "pini_multiplication",
+    "inputs": 
+    [
+        {
+            "name": "x",
+            "type": "pointer[3]",
+            "annotation":
+            ["D0", "D1", "D2"]
+        },
+        {
+            "name": "y",
+            "type": "pointer[3]",
+            "annotation":
+            ["D0", "D1", "D2"]
+        },
+        {
+            "name": "z",
+            "type": "pointer[3]",
+            "annotation":
+            ["D0", "D1", "D2"]
+        }
+    ],
+    "internal_functions":
+    [
+        {
+            "name": "getRandomness",
+            "arguments":
+            [
+                {
+                    "type" : "pointer[1]",
+                    "annotation": 
+                    ["R"]
+                }
+            ]
+        }
+    ]
+}

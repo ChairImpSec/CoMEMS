@@ -1,0 +1,28 @@
+{
+    "function_name": "PINI_XNOR",
+    "inputs": 
+    [
+        {
+            "name": "x",
+            "type": "pointer[4]",
+            "annotation":
+            ["D0", "D1", "D2","D3"]
+        },
+        {
+            "name": "y",
+            "type": "pointer[4]",
+            "annotation":
+            ["D0", "D1", "D2","D3"]
+        },
+        {
+            "name": "z",
+            "type": "pointer[4]",
+            "annotation":
+            ["D0", "D1", "D2","D3"]
+        }
+    ],
+    "internal_functions":
+    [
+
+    ]
+}
